@@ -15,6 +15,11 @@
             "email": "frederic.oudry@gmail.com"
         }
     ],
+    "config": {
+        "platform": {
+            "php": "7.1.33"
+        }
+    },
     "autoload": {
         "psr-4": {
             "Evaneos\\Enqueue\\Metric\\": "src"
